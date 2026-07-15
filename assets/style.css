@@ -1,0 +1,29 @@
+/* Main background */
+.main {
+    background-color: #f8f9fa;
+}
+
+/* Main title */
+h1 {
+    color: #0d6efd;
+    text-align: center;
+}
+
+/* Headers */
+h2, h3 {
+    color: #198754;
+}
+
+/* Metric cards */
+div[data-testid="metric-container"] {
+    background-color: white;
+    border-radius: 12px;
+    padding: 15px;
+    border: 2px solid #dee2e6;
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.1);
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background-color: #f1f3f5;
+}
